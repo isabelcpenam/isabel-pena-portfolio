@@ -97,7 +97,7 @@ if ($('#current-time').length) {
   document.querySelector('#current-time').textContent = currentTime;
 }
 
-var hiddenProjectNumbers = [9, 10, 11, 12, 13, 14, 15];
+var hiddenProjectNumbers = [10, 11, 12, 13, 14, 15];
 
 function isHiddenProjectNumber(projectNumber) {
   return hiddenProjectNumbers.indexOf(projectNumber) !== -1;
@@ -160,6 +160,13 @@ function getProjectMetadata(projectNumber) {
     };
   }
 
+  if (projectNumber === 9) {
+    return {
+      title: 'Project 9 — Spirit Bound Copy',
+      category: 'Placeholder · Game Design'
+    };
+  }
+
   var lastTwoDigits = projectNumber % 100;
   var suffix = lastTwoDigits >= 11 && lastTwoDigits <= 13
     ? 'th'
@@ -196,6 +203,10 @@ function getProjectImage(projectNumber) {
     return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/thubmnail-video-project.jpg';
   }
 
+  if (projectNumber === 9) {
+    return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/project-1-v1.webp';
+  }
+
   return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/project-' + projectNumber + '.webp';
 }
 
@@ -228,15 +239,22 @@ function getProjectThumbnail(projectNumber) {
     return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/thubmnail-video-project.jpg';
   }
 
+  if (projectNumber === 9) {
+    return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/spirit-bounf-thubmnail%20portfolio.jpg';
+  }
+
   return getProjectImage(projectNumber);
 }
 
-document.querySelectorAll('.projects-page .project-slider-box, .project-slider .project-slider-box').forEach(function(card, index) {
-  var projectNumber = index + 1;
-  if (projectNumber > 8) {
+document.querySelectorAll('.projects-page .project-slider-box, .project-slider .project-slider-box').forEach(function(card) {
+  var rawProjectId = card.getAttribute('data-project-id');
+  var projectNumber = rawProjectId !== null && rawProjectId !== '' ? Number(rawProjectId) : NaN;
+  if (!Number.isInteger(projectNumber) || projectNumber < 1 || projectNumber > 15 || isHiddenProjectNumber(projectNumber)) {
     card.hidden = true;
     return;
   }
+
+  card.hidden = false;
 
   var projectMetadata = getProjectMetadata(projectNumber);
   var projectTitle = card.querySelector('.project-content h3');
@@ -310,18 +328,21 @@ if (projectDetailTitle) {
   document.querySelectorAll('.project-eight-only').forEach(function(content) {
     content.hidden = projectNumber !== 8;
   });
+  document.querySelectorAll('.project-nine-only').forEach(function(content) {
+    content.hidden = projectNumber !== 9;
+  });
   document.querySelectorAll('.project-default-title-only').forEach(function(content) {
     content.hidden = projectNumber === 4;
   });
   document.querySelectorAll('.project-default-metadata-only').forEach(function(content) {
-    content.hidden = projectNumber === 2 || projectNumber === 3 || projectNumber === 4 || projectNumber === 5 || projectNumber === 6 || projectNumber === 7 || projectNumber === 8;
+    content.hidden = projectNumber === 2 || projectNumber === 3 || projectNumber === 4 || projectNumber === 5 || projectNumber === 6 || projectNumber === 7 || projectNumber === 8 || projectNumber === 9;
   });
   var nonSpiritHero = document.querySelector('.project-details-hero-wrap.non-spirit-bound-only .project-detail-default-hero');
   var nonSpiritHeroImage = nonSpiritHero && nonSpiritHero.querySelector('img');
   if (nonSpiritHeroImage) {
     nonSpiritHeroImage.src = getProjectImage(projectNumber);
     nonSpiritHeroImage.alt = projectMetadata.title;
-    nonSpiritHero.hidden = projectNumber === 2 || projectNumber === 3 || projectNumber === 4 || projectNumber === 5 || projectNumber === 8;
+    nonSpiritHero.hidden = projectNumber === 2 || projectNumber === 3 || projectNumber === 4 || projectNumber === 5 || projectNumber === 8 || projectNumber === 9;
   }
 
   var podcastHeroVideoPair = document.querySelector('.podcast-hero-video-pair');
@@ -406,7 +427,7 @@ if (projectDetailTitle) {
     section.hidden = projectNumber !== 1;
   });
   document.querySelectorAll('.non-spirit-bound-only').forEach(function(section) {
-    section.hidden = projectNumber === 1;
+    section.hidden = projectNumber === 1 || projectNumber === 9;
   });
   document.querySelectorAll('.project-three-only').forEach(function(content) {
     content.hidden = projectNumber !== 3;
@@ -418,14 +439,14 @@ if (projectDetailTitle) {
     content.hidden = projectNumber !== 4;
   });
   document.querySelectorAll('.placeholder-default-only').forEach(function(content) {
-    content.hidden = projectNumber === 5 || projectNumber === 6 || projectNumber === 7 || projectNumber === 8 || projectNumber < 5 || projectNumber > 8;
+    content.hidden = projectNumber >= 1 && projectNumber <= 9;
   });
 
   var relatedProjectCards = document.querySelectorAll('.project-detail-page .project-area .project-col-3 .project-slider-box');
   if (relatedProjectCards.length) {
-    var availableProjects = [1, 2, 3, 4, 5, 6, 7, 8]
+    var availableProjects = [9, 1, 2, 3, 4, 5, 6, 7, 8]
       .filter(function(candidateProject) {
-        return candidateProject !== projectNumber;
+        return candidateProject !== projectNumber && !isHiddenProjectNumber(candidateProject);
       });
 
     for (var shuffleIndex = availableProjects.length - 1; shuffleIndex > 0; shuffleIndex--) {
@@ -443,6 +464,7 @@ if (projectDetailTitle) {
       }
 
       card.hidden = false;
+      card.setAttribute('data-project-id', relatedProjectNumber);
       var relatedProjectMetadata = getProjectMetadata(relatedProjectNumber);
       var projectImage = card.querySelector('.project-img img');
 
