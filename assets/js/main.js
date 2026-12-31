@@ -162,8 +162,8 @@ function getProjectMetadata(projectNumber) {
 
   if (projectNumber === 9) {
     return {
-      title: 'Project 9 — Spirit Bound Copy',
-      category: 'Placeholder · Game Design'
+      title: 'Frog Fall',
+      category: 'Technical UI Design'
     };
   }
 
@@ -204,7 +204,7 @@ function getProjectImage(projectNumber) {
   }
 
   if (projectNumber === 9) {
-    return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/project-1-v1.webp';
+    return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/frog-fall-thumbnail.jpg';
   }
 
   return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/project-' + projectNumber + '.webp';
@@ -240,7 +240,7 @@ function getProjectThumbnail(projectNumber) {
   }
 
   if (projectNumber === 9) {
-    return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/spirit-bounf-thubmnail%20portfolio.jpg';
+    return 'https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/frog-fall-thumbnail.jpg';
   }
 
   return getProjectImage(projectNumber);

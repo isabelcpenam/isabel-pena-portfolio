@@ -44,8 +44,8 @@
     <!-- ===== Stylesheet ===== -->
     <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="./assets/css/swiper.min.css">
-    <link rel="stylesheet" href="./assets/css/style.css?v=20261027-heartbeat">
-    <link rel="stylesheet" href="./assets/css/responsive.css?v=20261015-project-7-bhs">
+    <link rel="stylesheet" href="./assets/css/style.css?v=20261230-frog-fall-3">
+    <link rel="stylesheet" href="./assets/css/responsive.css?v=20261230-frog-fall-3">
 </head>
 
 <body>
@@ -214,30 +214,30 @@
                     </div>
                 </section>
 
-                <!-- Project 9 Placeholder (duplicated from Spirit Bound layout; replace contents when ready) -->
+                <!-- Project 9: Frog Fall -->
                 <section class="project-detail-top project-nine-only" hidden>
                     <div class="custom-container">
                         <div class="custom-row">
                             <div class="left">
                                 <div class="project-detail-header section-header">
                                     <h4 class="subtitle common-box">
-                                        Project 9 (Draft)
+                                        Frog Fall
                                     </h4>
                                     <div class="animation-texts-wrap">
                                         <div class="animation-text-inner">
                                             <ul>
-                                                <li>⌘ PROJECT 9 PLACEHOLDER • Duplicated from Spirit Bound layout • Replace with real case study ⌘</li>
-                                                <li>PROJECT 9 PLACEHOLDER • Duplicated from Spirit Bound layout • Replace with real case study ⌘</li>
-                                                <li>PROJECT 9 PLACEHOLDER • Duplicated from Spirit Bound layout • Replace with real case study ⌘</li>
+                                                <li>⌘ Technical UI Design • HUD Design • Unity Implementation • Prefabs • Pixel Art ⌘</li>
+                                                <li>Technical UI Design • HUD Design • Unity Implementation • Prefabs • Pixel Art ⌘</li>
+                                                <li>Technical UI Design • HUD Design • Unity Implementation • Prefabs • Pixel Art ⌘</li>
                                             </ul>
                                         </div>
                                     </div>
                                 </div>
 
                                 <div class="project-top-content">
-                                    <span>PLACEHOLDER · GAME DESIGN</span>
-                                    <h2>Project 9 — Spirit Bound Copy</h2>
-                                    <p>This is a separate placeholder case study dedicated to Project 9 (project-detail.html?project=9). Its layout and sections were duplicated from Spirit Bound (Project 1) so you can replace this copy, media, embeds, and credits with the real project later without affecting Project 1 or any other case study.</p>
+                                    <span>TECHNICAL UI DESIGN</span>
+                                    <h2>Frog Fall</h2>
+                                    <p>Frog Fall is a 2D vertical platformer about a frog with a headband, a grappling tongue, and ten minutes to reach the top. It was built in Unity by a six-person team for my master's degree in video game design at Universidad Europea. As the Technical UI Designer, I designed the complete interface and HUD in Adobe Illustrator, then built it in Unity as working prefabs, with the states, animations, and test tools our programmers needed to connect it to the game.</p>
                                 </div>
 
                             </div>
@@ -248,7 +248,7 @@
                                             <i class="las la-user"></i>
                                         </div>
                                         <div class="content">
-                                            <p><strong>Status</strong> - Placeholder (Project 9 Draft)</p>
+                                            <p><strong>Team</strong> - 6 people · Master's project</p>
                                         </div>
                                     </li>
                                     <li>
@@ -256,7 +256,7 @@
                                             <i class="las la-calendar"></i>
                                         </div>
                                         <div class="content">
-                                            <p><strong>Date</strong> - 2026 (Draft)</p>
+                                            <p><strong>Date</strong> - 2026</p>
                                         </div>
                                     </li>
                                     <li>
@@ -264,7 +264,7 @@
                                             <i class="las la-chart-bar"></i>
                                         </div>
                                         <div class="content">
-                                            <p><strong>Template Source</strong> - Spirit Bound (Project 1)</p>
+                                            <p><strong>Tools</strong> - Adobe Illustrator · Unity 6 · TextMeshPro · C# (AI-assisted) · GitLab · Sourcetree</p>
                                         </div>
                                     </li>
                                     <li>
@@ -272,7 +272,7 @@
                                             <i class="las la-industry"></i>
                                         </div>
                                         <div class="content">
-                                            <p><strong>URL</strong> - project-detail.html?project=9</p>
+                                            <p><strong>My role</strong> - Technical UI Designer (UI Design + Unity Implementation)</p>
                                         </div>
                                     </li>
                                 </ul>
@@ -282,6 +282,199 @@
 
                     </div>
                 </section>
+
+                <div class="project-details-hero-wrap project-nine-only" hidden>
+                    <div class="custom-container project-video-container">
+                        <div class="project-details-hero-img project-video-hero frog-fall-hero">
+                            <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Flow_title_menu_loading.gif" alt="Animated flow of the Frog Fall interface, from the title screen to the main menu and the loading screen" width="1280" height="720" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-and-solution-wrap project-nine-only spirit-bound-overview frog-fall-overview" hidden>
+                    <div class="custom-container">
+                        <div class="problem-solution-box problem-card">
+                            <h4 class="subtitle common-box">Problem</h4>
+                            <div class="content-box">
+                                <p>Frog Fall was developed over two assignments. In the first, we built the core game. In the second, we refined it with our instructor's feedback and added features of our own.</p>
+                                <p>That feedback revealed a discoverability problem: the tongue, our key mechanic, was easy to miss because nothing in the HUD pointed to it. The second version also gave the tongue a 10-second cooldown, so players now had a timer to track too.</p>
+                                <p>The interface had to introduce the tongue, show when it was ready, and keep time and height visible without covering the climb.</p>
+                            </div>
+                        </div>
+                        <div class="problem-solution-box solution-card">
+                            <h4 class="subtitle common-box">Solution</h4>
+                            <div class="content-box">
+                                <ul class="solution-list">
+                                    <li><strong>Visible mechanic:</strong> A tongue icon refills over 10 seconds and lights up when the hook is ready, with an E key showing how to use it.</li>
+                                    <li><strong>Light HUD:</strong> Height, time, and controls stay along the top and edges, leaving the play area open.</li>
+                                    <li><strong>Learnable controls:</strong> A dedicated page shows how to move and illustrates how to aim the tongue.</li>
+                                    <li><strong>Clear system feedback:</strong> The loading ring fills as the game loads, so a wait never looks like a crash.</li>
+                                    <li><strong>A reason to retry:</strong> Both end panels compare the run with the player's best result.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="problem-solution-box contributions-card">
+                            <h4 class="subtitle common-box">Contributions</h4>
+                            <div class="content-box">
+                                <ul class="solution-list">
+                                    <li><strong>UI and HUD design:</strong> Designed every screen, panel, icon, and HUD element in Illustrator as one pixel-art system.</li>
+                                    <li><strong>Unity implementation:</strong> Built the interface with Canvas, Image, Button, and TextMeshPro components, setting up layouts and layer order for elements with several configurations.</li>
+                                    <li><strong>Prefab architecture:</strong> Organized the main menu and gameplay UI into reusable prefabs.</li>
+                                    <li><strong>UI animation:</strong> Created the animated loading ring and the radial cooldown icon, which moves from used to recharging to ready.</li>
+                                    <li><strong>Interaction states:</strong> Configured normal, hover, and pressed button states, plus the corner brackets that follow the selected option in the pause menu.</li>
+                                    <li><strong>Prototyping and testing:</strong> Used AI-assisted C# scripts to connect UI behavior, including an F8 debug trigger to test the cooldown icon before the gameplay logic was ready.</li>
+                                    <li><strong>Developer handoff:</strong> Delivered working UI for integration, including volume sliders ready to connect to the audio code.</li>
+                                    <li><strong>Project setup:</strong> Created the GitLab repository and organized the initial folder and scene structure.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="project-nine-only frog-fall-details" hidden>
+                    <div class="custom-container">
+
+                        <div class="frog-fall-section">
+                            <h4 class="subtitle common-box">Tongue Cooldown</h4>
+                            <div class="frog-fall-feature">
+                                <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Tongue_cooldown_real_time_10s.gif" alt="Tongue cooldown icon refilling in real time over 10 seconds" width="520" height="520" loading="lazy">
+                                <div>
+                                    <h3>The icon that made the mechanic visible</h3>
+                                    <p>Celeste was our closest reference as a climbing platformer. While studying it, I found it frustrating that the HUD has no dedicated stamina indicator. Frog Fall has no stamina, but its tongue has the same problem: a limited ability the player has to track.</p>
+                                    <p>I gave it a permanent place in the HUD and built a temporary F8 trigger to test the full animation in Unity before the real cooldown existed. Ángel then connected it to the player code. While it recharges, the tongue is dimmed and a green ring fills around it. When it is ready, the tongue returns to full color, and the outline and E key turn yellow.</p>
+                                </div>
+                            </div>
+                            <ul class="frog-fall-cooldown">
+                                <li><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Tongue_cooldown_00.png" alt="" width="396" height="411" loading="lazy"><span>Just used</span></li>
+                                <li><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Tongue_cooldown_25.png" alt="" width="396" height="411" loading="lazy"><span>25%</span></li>
+                                <li><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Tongue_cooldown_50.png" alt="" width="396" height="411" loading="lazy"><span>50%</span></li>
+                                <li><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Tongue_cooldown_75.png" alt="" width="396" height="411" loading="lazy"><span>75%</span></li>
+                                <li class="is-ready"><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Tongue_ready.png" alt="" width="427" height="427" loading="lazy"><span>Ready</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="frog-fall-section">
+                            <h4 class="subtitle common-box">HUD in Play</h4>
+                            <p>I wanted the HUD to work the way it does in Mario games: always there when you need it, never competing with the level. Dark outlines keep each element readable over changing backgrounds.</p>
+                            <div class="frog-fall-grid frog-fall-grid-2">
+                                <figure>
+                                    <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Gameplay_HUD_ready.webp" alt="Frog Fall gameplay outside a cabin at the start of a run, with the HUD showing 0 km, 09:57 and the tongue ready" width="1894" height="1023" loading="lazy">
+                                    <figcaption><strong>Tongue ready</strong> The start of a run, with the full HUD in place.</figcaption>
+                                </figure>
+                                <figure>
+                                    <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Gameplay_HUD_cooldown.webp" alt="Frog Fall gameplay in mid-air, with the HUD showing 4 km, 09:43 and the tongue on cooldown" width="1893" height="1036" loading="lazy">
+                                    <figcaption><strong>Tongue on cooldown</strong> The dimmed icon reads at a glance during a jump.</figcaption>
+                                </figure>
+                            </div>
+                            <ul class="frog-fall-legend">
+                                <li><div><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Distance_counter.png" alt="" width="1261" height="350" loading="lazy"></div><strong>Height</strong><span>How far up the player has climbed.</span></li>
+                                <li><div><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Timer.png" alt="" width="1160" height="400" loading="lazy"></div><strong>Countdown</strong><span>Ten minutes to reach the top, or the run is lost.</span></li>
+                                <li><div><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/HUD_settings_normal.png" alt="" width="400" height="574" loading="lazy"></div><strong>Shortcuts</strong><span>Key hints under the buttons teach ESC and TAB.</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="frog-fall-section">
+                            <h4 class="subtitle common-box">Screen by Screen</h4>
+                            <div class="frog-fall-grid frog-fall-grid-2">
+                                <figure>
+                                    <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/01_Title.webp" alt="Frog Fall title screen with the logo, a press any key to start ribbon, team credits and version number" width="3840" height="2160" loading="lazy">
+                                    <figcaption><strong>01. Title screen</strong> Inspired by Blasphemous, Celeste, and Destiny 2. The logo, one clear prompt, the version number, and the team credits are visible from the first second.</figcaption>
+                                </figure>
+                                <figure>
+                                    <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/02_Main_menu.webp" alt="Frog Fall main menu with start game, settings and exit game buttons beside the frog character" width="3840" height="2160" loading="lazy">
+                                    <figcaption><strong>02. Main menu</strong> Three color-coded actions, following the simple, minimal menus of Celeste and Addams Family Values.</figcaption>
+                                </figure>
+                                <figure>
+                                    <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/04_Controls.webp" alt="Frog Fall controls panel showing WASD to move, E plus mouse to aim the tongue, and an illustration of the hook" width="3840" height="2160" loading="lazy">
+                                    <figcaption><strong>03. Controls</strong> Keys, actions, and a small illustration explain the tongue before the player needs it.</figcaption>
+                                </figure>
+                                <figure>
+                                    <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Loading_screen.gif" alt="Frog Fall loading screen with a green ring filling over a pixel-art night sky" width="1280" height="720" loading="lazy">
+                                    <figcaption><strong>04. Loading</strong> A quiet night sky and a central ring that shows real progress.</figcaption>
+                                </figure>
+                            </div>
+                            <div class="frog-fall-grid frog-fall-grid-2">
+                                <figure>
+                                    <div class="frog-fall-stage"><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Settings_sliders.gif" alt="Frog Fall settings panel with animated master, music and sound effects volume sliders" width="917" height="754" loading="lazy"></div>
+                                    <figcaption><strong>05. Settings</strong> Separate master, music, and SFX volume, plus mute and a link to the controls.</figcaption>
+                                </figure>
+                                <figure>
+                                    <div class="frog-fall-stage"><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Pause_menu_selection.gif" alt="Frog Fall pause menu with green corner brackets moving between resume, restart and exit" width="1102" height="975" loading="lazy"></div>
+                                    <figcaption><strong>06. Pause</strong> Corner brackets mark the selected option, so the choice never depends on color alone.</figcaption>
+                                </figure>
+                                <figure>
+                                    <div class="frog-fall-stage"><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Win_panel.webp" alt="You won panel showing distance and time with the player's best results" width="2300" height="1138" loading="lazy"></div>
+                                    <figcaption><strong>07. You won!</strong> Reaching the top shows distance and time beside the player's best.</figcaption>
+                                </figure>
+                                <figure>
+                                    <div class="frog-fall-stage"><img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Lose_panel.webp" alt="You lost panel with a crying frog under a rain cloud, showing distance and best distance" width="2300" height="1138" loading="lazy"></div>
+                                    <figcaption><strong>08. You lost!</strong> When time runs out, the best distance gives the player something to beat.</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+
+                        <div class="frog-fall-section">
+                            <h4 class="subtitle common-box">Button States</h4>
+                            <p>I designed normal, hover, and pressed versions of each button and configured the transitions in Unity, so the interface responds to every action.</p>
+                            <div class="frog-fall-states">
+                                <span>Normal</span><span>Hover</span><span>Pressed</span>
+                                <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Menu_start_game_normal.png" alt="Start game button, normal state" width="2356" height="464" loading="lazy">
+                                <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Menu_start_game_hover.png" alt="Start game button, hover state" width="2356" height="464" loading="lazy">
+                                <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/Menu_start_game_pressed.png" alt="Start game button, pressed state" width="2356" height="464" loading="lazy">
+                                <img class="is-icon" src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/HUD_settings_normal.png" alt="Settings gear, normal state" width="400" height="574" loading="lazy">
+                                <img class="is-icon" src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/HUD_settings_hover.png" alt="Settings gear, hover state" width="400" height="574" loading="lazy">
+                                <img class="is-icon" src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/frog-fall/HUD_settings_pressed.png" alt="Settings gear, pressed state" width="400" height="574" loading="lazy">
+                            </div>
+                        </div>
+
+                        <div class="frog-fall-columns">
+                            <div class="frog-fall-section frog-fall-process">
+                                <h4 class="subtitle common-box">Design Process</h4>
+                                <h3>01. References</h3>
+                                <p>I collected title screens, menus, HUDs, pause menus, and results screens from other games, looking at what each one shows first and what it leaves out.</p>
+                                <h3>02. UI Design in Illustrator</h3>
+                                <p>I designed the screens, panels, and icons as one pixel-art system: high-contrast panels, a retro typeface, and a consistent color for each type of action.</p>
+                                <h3>03. Implementation in Unity</h3>
+                                <p>I imported the static artwork as sprites and used TextMeshPro for values that change during play. The main menu and gameplay interface became reusable prefabs, with pause and results as overlays so the player never leaves the level. I set up the button states and selection feedback, and used AI-assisted C# scripts to connect and test the interactions.</p>
+                                <h3>04. Iteration and Integration</h3>
+                                <p>For the second assignment, I turned our instructor's feedback into the cooldown icon and its E prompt. I handed over working UI rather than static images: Daniel connected the volume sliders to the audio, and Ángel added the 10-second cooldown to the player code and integrated the UI into the final build.</p>
+                            </div>
+
+                            <div class="frog-fall-section">
+                                <h4 class="subtitle common-box">Team Workflow</h4>
+                                <p>All six of us worked on the same Unity project through one shared GitLab repository, using Sourcetree to commit, pull, and push changes. Each person had their own branch, so we could build the UI, gameplay, and levels in parallel without overwriting each other's work.</p>
+                                <p>Ángel Arregui was the backbone of that process. He managed the branches, merged everyone's work, integrated every system into the final game, and prepared the build. He was also the person we all turned to with technical questions.</p>
+                                <p>Clear ownership and a tidy folder structure kept the repository organized from the first version to the final build.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <div class="project-details-hero-wrap project-nine-only" hidden>
+                    <div class="custom-container spirit-bound-game-container">
+                        <h4 class="subtitle common-box spirit-bound-game-title">Play Frog Fall</h4>
+                        <iframe class="spirit-bound-game-frame" title="Play Frog Fall" src="https://itch.io/embed-upload/22261607?color=333333" allowfullscreen loading="lazy" width="1280" height="740"><a href="https://isabelcpenam.itch.io/frog-fall">Play Frog Fall on itch.io</a></iframe>
+                    </div>
+                </div>
+
+                <div class="project-details-content-box-2 project-nine-only spirit-bound-credits" hidden>
+                    <div class="custom-container">
+                        <div class="project-details-content-box-2-inner">
+                            <h4 class="subtitle common-box">Credits</h4>
+                            <p>Frog Fall was developed by a six-person team at Universidad Europea.</p>
+                            <ul class="team-credit-list">
+                                <li><strong>Isabel Peña</strong><span>Technical UI Design / Unity UI Implementation / Project Setup</span></li>
+                                <li><strong>Ángel Arregui</strong><span>Lead Programmer / Gameplay Systems / Branch Management &amp; Merging / Full Game Integration / Final Build / Technical Support for the Team</span></li>
+                                <li><strong>Daniel Herrera</strong><span>Music &amp; SFX / Volume Slider Code / Score, Timer &amp; Victory Logic</span></li>
+                                <li><strong>Andrés Díaz</strong><span>Level Design 1 / Asset Placement &amp; Progression</span></li>
+                                <li><strong>Francisco Javier Marín</strong><span>Level Design 2 / Asset Placement &amp; Progression</span></li>
+                                <li><strong>Gian Franco Choque</strong><span>Level Design 3 / Asset Placement &amp; Progression</span></li>
+                            </ul>
+                            <p>The levels also use environment art from the Unity Asset Store.</p>
+                        </div>
+                    </div>
+                </div>
 
                 <section class="project-detail-top non-spirit-bound-only">
                     <div class="custom-container">
@@ -415,16 +608,6 @@
         </div>
     </div>
 </div>
-
-                <div class="project-details-hero-wrap project-nine-only" hidden>
-                    <div class="custom-container project-video-container">
-                        <div class="project-details-hero-img project-video-hero">
-                            <video autoplay loop muted playsinline preload="metadata">
-                                <source src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/v1-project-detail-hero.mp4" type="video/mp4">
-                            </video>
-                        </div>
-                    </div>
-                </div>
 
                 <div class="project-details-hero-wrap non-spirit-bound-only">
                     <div class="custom-container">
@@ -891,12 +1074,6 @@
                     </div>
                 </div>
 
-                <div class="project-details-content-box-2 gameplay-caption project-nine-only" hidden>
-                    <div class="project-details-content-box-2-inner">
-                        <p>[Project 9 Placeholder Caption] Duplicated from Spirit Bound — replace this video and caption with Project 9's real hero media and description.</p>
-                    </div>
-                </div>
-
                 <div class="problem-and-solution-wrap non-spirit-bound-only placeholder-default-only" hidden>
                     <div class="custom-container">
                         <div class="problem-solution-box">
@@ -1236,59 +1413,6 @@
                     </div>
                 </div>
 
-                <div class="problem-and-solution-wrap project-nine-only spirit-bound-overview" hidden>
-                    <div class="custom-container">
-                        <div class="problem-solution-box problem-card">
-                            <h4 class="subtitle common-box">Problem [Project 9]</h4>
-                            <div class="content-box">
-                                <p>[Project 9 Placeholder] Describe the core design problem, constraints, and goals for Project 9 here. This block is completely independent from Spirit Bound (Project 1).</p>
-                            </div>
-                        </div>
-                        <div class="problem-solution-box solution-card">
-                            <h4 class="subtitle common-box">Solution [Project 9]</h4>
-                            <div class="content-box">
-                                <ul class="solution-list">
-                                    <li><strong>Placeholder Item 1:</strong> Replace with Project 9's key design decision.</li>
-                                    <li><strong>Placeholder Item 2:</strong> Replace with Project 9's pacing or flow approach.</li>
-                                    <li><strong>Placeholder Item 3:</strong> Replace with Project 9's main interaction or system.</li>
-                                    <li><strong>Placeholder Item 4:</strong> Replace with Project 9's feedback or clarity details.</li>
-                                    <li><strong>Placeholder Item 5:</strong> Replace with Project 9's final outcome or resolution.</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="problem-solution-box contributions-card">
-                            <h4 class="subtitle common-box">Contributions [Project 9]</h4>
-                            <div class="content-box">
-                                <ul class="solution-list">
-                                    <li><strong>Role 1:</strong> Replace with your contributions for Project 9.</li>
-                                    <li><strong>Role 2:</strong> Replace with tools, assets, or systems you created.</li>
-                                    <li><strong>Role 3:</strong> Replace with animation, UI, or visual direction details.</li>
-                                    <li><strong>Role 4:</strong> Replace with implementation or prototyping details.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-img-2-col spirit-bound-diagrams project-nine-only" hidden>
-                    <div class="custom-container">
-                        <div class="project-img-2-col-box">
-                            <div class="diagram-heading">
-                                <h3 class="diagram-title common-box">Diagram 1 [Project 9 Placeholder]</h3>
-                                <p class="diagram-description">Replace with Project 9's first process diagram, layout, or screenshot.</p>
-                            </div>
-                            <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/project-1-diagram-2.webp" alt="Project 9 placeholder diagram 1" loading="lazy">
-                        </div>
-                        <div class="project-img-2-col-box">
-                            <div class="diagram-heading">
-                                <h3 class="diagram-title common-box">Diagram 2 [Project 9 Placeholder]</h3>
-                                <p class="diagram-description">Replace with Project 9's second process diagram, flow chart, or screenshot.</p>
-                            </div>
-                            <img src="https://pub-dd5b24c34c3b4eed838f8b9eaa2c9873.r2.dev/project-1-diagram-1.webp" alt="Project 9 placeholder diagram 2" loading="lazy">
-                        </div>
-                    </div>
-                </div>
-
                 <div class="project-img-2-col non-spirit-bound-only placeholder-default-only" hidden>
                     <div class="custom-container">
                         <div class="project-img-2-col-box">
@@ -1381,15 +1505,6 @@
                     </div>
                 </div>
 
-                <div class="project-details-content-box-2 project-nine-only spirit-bound-reflection" hidden>
-                    <div class="custom-container">
-                        <div class="project-details-content-box-2-inner">
-                            <h4 class="subtitle common-box">Reflection [Project 9 Placeholder]</h4>
-                            <p>Replace this section with your takeaway and reflection for Project 9. Editing any section marked <code>.project-nine-only</code> in <code>project-detail.html</code> updates only Project 9 without touching Spirit Bound (Project 1).</p>
-                        </div>
-                    </div>
-                </div>
-
                 <div class="project-details-content-box-2 non-spirit-bound-only placeholder-default-only" hidden>
                     <div class="custom-container">
                         <div class="project-details-content-box-2-inner">
@@ -1409,20 +1524,6 @@
                     <div class="custom-container spirit-bound-game-container">
                         <h4 class="subtitle common-box spirit-bound-game-title">Spirit Bound - Full Game</h4>
                         <iframe class="spirit-bound-game-frame" title="Play Spirit Bound - Full Game" src="https://itch.io/embed-upload/19573100?color=333333" allowfullscreen width="1152" height="668"><a href="https://isabelcpenam.itch.io/spiritbound">Play Spirit Bound on itch.io</a></iframe>
-                    </div>
-                </div>
-
-                <div class="project-details-hero-wrap project-nine-only" hidden>
-                    <div class="custom-container spirit-bound-game-container">
-                        <h4 class="subtitle common-box spirit-bound-game-title">Project 9 Placeholder — Embed 1 (Spirit Bound Copy)</h4>
-                        <iframe class="spirit-bound-game-frame" title="Project 9 Placeholder Embed 1" src="https://itch.io/embed-upload/19572994?color=333333" allowfullscreen loading="lazy" width="1152" height="668"><a href="https://isabelcpenam.itch.io/boo-boss-fight">Play Spirit Bound - Boss Fight on itch.io</a></iframe>
-                    </div>
-                </div>
-
-                <div class="project-details-hero-wrap project-nine-only" hidden>
-                    <div class="custom-container spirit-bound-game-container">
-                        <h4 class="subtitle common-box spirit-bound-game-title">Project 9 Placeholder — Embed 2 (Spirit Bound Copy)</h4>
-                        <iframe class="spirit-bound-game-frame" title="Project 9 Placeholder Embed 2" src="https://itch.io/embed-upload/19573100?color=333333" allowfullscreen loading="lazy" width="1152" height="668"><a href="https://isabelcpenam.itch.io/spiritbound">Play Spirit Bound on itch.io</a></iframe>
                     </div>
                 </div>
 
@@ -1464,19 +1565,6 @@
                             </ul>
                             <p><strong>Shared contribution</strong></p>
                             <p>The team collaborated on the overall concept, visual direction, character development and game assets. The main character was developed collaboratively, while I was responsible for adapting and animating game assets in Aseprite where needed.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-details-content-box-2 project-nine-only spirit-bound-credits" hidden>
-                    <div class="custom-container">
-                        <div class="project-details-content-box-2-inner">
-                            <h4 class="subtitle common-box">Credits [Project 9 Placeholder]</h4>
-                            <p>Replace this block with the team credits and shared contributions for Project 9.</p>
-                            <ul class="team-credit-list">
-                                <li><strong>Contributor 1</strong><span>Role / Contribution (Placeholder)</span></li>
-                                <li><strong>Isabel Peña</strong><span>Role / Contribution (Placeholder)</span></li>
-                            </ul>
                         </div>
                     </div>
                 </div>
@@ -1626,7 +1714,7 @@
     <script src="./assets/js/bootstrap.bundle.min.js"></script>
     <script src="./assets/js/swiper.min.js"></script>
     <script src="./assets/js/moment.min.js"></script>
-    <script src="./assets/js/main.js?v=20261015-project-7-bhs"></script>
+    <script src="./assets/js/main.js?v=20261230-frog-fall-3"></script>
     <script src="./assets/js/cookie-banner.js"></script>
 </body>
 
